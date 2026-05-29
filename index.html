@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelle | Luxury Fashion Showcase</title>
+    <meta
+      name="description"
+      content="Aurelle is a luxury fashion showcase for curated watches, bags, sunglasses, jewelry, and statement accessories with direct WhatsApp inquiries."
+    />
+    <meta name="theme-color" content="#111111" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-elevated="false">
+      <a class="brand" href="#home" aria-label="Aurelle home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Aurelle</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#collections">Collections</a>
+        <a href="#editorial">Editorial</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Inquiry</a>
+      </nav>
+
+      <a class="nav-cta" href="https://wa.me/919145933905?text=Hello%20Aurelle%2C%20I%20want%20to%20explore%20your%20luxury%20collection." target="_blank" rel="noreferrer">
+        WhatsApp
+      </a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1800&q=86"
+            alt=""
+          />
+        </div>
+        <div class="hero-content section-wrap reveal">
+          <h1 id="hero-title">Luxury pieces for a sharper signature.</h1>
+          <p>
+            Curated watches, bags, sunglasses, jewelry, and statement accessories selected for
+            polished wardrobes and limited seasonal showcases.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products">Shop the Collection</a>
+            <a class="button button-secondary" href="https://wa.me/919145933905?text=Hello%20Aurelle%2C%20I%20want%20a%20luxury%20fashion%20inquiry." target="_blank" rel="noreferrer">WhatsApp Inquiry</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="collections section-wrap" id="collections" aria-labelledby="collections-title">
+        <div class="section-heading reveal">
+          <span>Featured collections</span>
+          <h2 id="collections-title">Four edits, one premium wardrobe language.</h2>
+        </div>
+
+        <div class="collection-grid">
+          <article class="collection-card reveal">
+            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=84" alt="Luxury wrist watch" />
+            <div>
+              <h3>Watches</h3>
+              <p>Precision pieces with polished metals, dark dials, and evening-ready straps.</p>
+            </div>
+          </article>
+          <article class="collection-card reveal">
+            <img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=84" alt="Premium leather handbag" />
+            <div>
+              <h3>Bags</h3>
+              <p>Structured silhouettes for office, travel, events, and daily statement dressing.</p>
+            </div>
+          </article>
+          <article class="collection-card reveal">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=84" alt="Designer sunglasses" />
+            <div>
+              <h3>Sunglasses</h3>
+              <p>Sharp frames with quiet branding, clean lines, and strong first impressions.</p>
+            </div>
+          </article>
+          <article class="collection-card reveal">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=84" alt="Gold jewelry display" />
+            <div>
+              <h3>Jewelry</h3>
+              <p>Minimal gold, sculptural accents, and refined finishing for layered looks.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="editorial" id="editorial" aria-labelledby="editorial-title">
+        <div class="editorial-inner section-wrap">
+          <div class="editorial-copy reveal">
+            <span>Editorial showcase</span>
+            <h2 id="editorial-title">Complete looks built around one decisive accessory.</h2>
+            <p>
+              Aurelle presents fewer products with stronger context: each item is shown as part of
+              a full outfit direction so shoppers can imagine the occasion before they inquire.
+            </p>
+            <a class="text-link" href="#products">View selected pieces</a>
+          </div>
+          <div class="editorial-gallery reveal" aria-label="Styled luxury fashion looks">
+            <img class="gallery-tall" src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=86" alt="Editorial fashion look with luxury styling" />
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=84" alt="Luxury shopping and fashion styling" />
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=84" alt="Statement fashion outfit" />
+          </div>
+        </div>
+      </section>
+
+      <section class="products section-wrap" id="products" aria-labelledby="products-title">
+        <div class="section-heading product-heading reveal">
+          <span>Selected pieces</span>
+          <h2 id="products-title">A compact catalog made for confident inquiry.</h2>
+        </div>
+
+        <div class="filter-bar reveal" aria-label="Product filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="watches">Watches</button>
+          <button class="filter-button" type="button" data-filter="bags">Bags</button>
+          <button class="filter-button" type="button" data-filter="sunglasses">Sunglasses</button>
+          <button class="filter-button" type="button" data-filter="jewelry">Jewelry</button>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal" data-category="watches">
+            <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=84" alt="Noir Eclipse watch" />
+            <div class="product-info">
+              <p class="product-category">Watch</p>
+              <h3>Noir Eclipse</h3>
+              <p>Black dial, polished case, and formal leather strap.</p>
+              <div class="product-row">
+                <span>₹18,900</span>
+                <button class="inquiry-button" type="button" data-product="Noir Eclipse watch">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="bags">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=84" alt="Maison carryall bag" />
+            <div class="product-info">
+              <p class="product-category">Bag</p>
+              <h3>Maison Carryall</h3>
+              <p>Structured day bag with premium hardware and clean edges.</p>
+              <div class="product-row">
+                <span>₹24,500</span>
+                <button class="inquiry-button" type="button" data-product="Maison Carryall bag">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="sunglasses">
+            <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=900&q=84" alt="Riviera sunglasses" />
+            <div class="product-info">
+              <p class="product-category">Sunglasses</p>
+              <h3>Riviera Frame</h3>
+              <p>Gloss frame, smoked lens, and angular profile.</p>
+              <div class="product-row">
+                <span>₹8,800</span>
+                <button class="inquiry-button" type="button" data-product="Riviera Frame sunglasses">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="jewelry">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=84" alt="Aurelia gold ring" />
+            <div class="product-info">
+              <p class="product-category">Jewelry</p>
+              <h3>Aurelia Ring</h3>
+              <p>Gold-toned sculptural ring for everyday polish.</p>
+              <div class="product-row">
+                <span>₹6,400</span>
+                <button class="inquiry-button" type="button" data-product="Aurelia Ring jewelry">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="watches">
+            <img src="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?auto=format&fit=crop&w=900&q=84" alt="Goldline chronograph watch" />
+            <div class="product-info">
+              <p class="product-category">Watch</p>
+              <h3>Goldline Chrono</h3>
+              <p>Warm metal finish with a crisp, occasion-ready face.</p>
+              <div class="product-row">
+                <span>₹21,750</span>
+                <button class="inquiry-button" type="button" data-product="Goldline Chrono watch">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="bags">
+            <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=84" alt="Velvet evening clutch" />
+            <div class="product-info">
+              <p class="product-category">Bag</p>
+              <h3>Velvet Clutch</h3>
+              <p>Evening silhouette with soft texture and minimal closure.</p>
+              <div class="product-row">
+                <span>₹12,300</span>
+                <button class="inquiry-button" type="button" data-product="Velvet Clutch bag">Inquire</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="trust section-wrap" aria-label="Store promises">
+        <div class="trust-grid">
+          <article class="trust-item reveal">
+            <span>01</span>
+            <h3>Authentic curation</h3>
+            <p>Each product is selected for finish, versatility, and premium styling potential.</p>
+          </article>
+          <article class="trust-item reveal">
+            <span>02</span>
+            <h3>Direct inquiry</h3>
+            <p>Ask for availability, styling help, and purchase details directly on WhatsApp.</p>
+          </article>
+          <article class="trust-item reveal">
+            <span>03</span>
+            <h3>Limited drops</h3>
+            <p>Compact seasonal collections keep the catalog refined instead of crowded.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel reveal">
+          <div>
+            <span>Private inquiry</span>
+            <h2 id="contact-title">Request availability or styling support.</h2>
+            <p>
+              Share the product name, occasion, and preferred budget. We will prepare the next step
+              through WhatsApp.
+            </p>
+          </div>
+          <form class="contact-form" aria-label="Luxury product inquiry form">
+            <label>
+              Name
+              <input type="text" name="name" autocomplete="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Product or category
+              <input type="text" name="product" placeholder="Noir Eclipse watch" required />
+            </label>
+            <label>
+              Occasion
+              <input type="text" name="occasion" placeholder="Wedding, office, travel, gifting" />
+            </label>
+            <button class="button button-primary" type="submit">Continue on WhatsApp</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a href="#home" class="footer-brand">Aurelle</a>
+      <p>Luxury fashion showcase with direct WhatsApp inquiries.</p>
+      <a href="mailto:jahanvikhatri311@gmail.com">jahanvikhatri311@gmail.com</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
